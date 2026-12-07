@@ -28,9 +28,9 @@ Real-time rated chess, offline bots and puzzles, one Kotlin Multiplatform codeba
 **Stack:** Kotlin · Compose Multiplatform · Ktor · Koin · Decompose · Firebase &nbsp;|&nbsp; Spring Boot · PostgreSQL · JWT
 
 <p align="center">
-  <img src="assets/brilliant-chess/1.webp" width="220" alt="Brilliant Chess home screen" />
-  <img src="assets/brilliant-chess/2.webp" width="220" alt="A game against the computer" />
-  <img src="assets/brilliant-chess/3.webp" width="220" alt="Game result with rating change" />
+  <img src="assets/brilliant-chess/1.webp" width="220" alt="Your chess, your way: Brilliant Chess home screen" />
+  <img src="assets/brilliant-chess/2.webp" width="220" alt="Play real opponents in bullet, blitz and rapid" />
+  <img src="assets/brilliant-chess/3.webp" width="220" alt="Stockfish game review, move by move" />
 </p>
 
 ### 📒 OweBook
